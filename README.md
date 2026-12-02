@@ -18,7 +18,7 @@ A user can hide the preset in Forge Store's Sources and add their own sources be
 |---|---|
 | `io.glitchr.toolkit` - Forge Toolkit | Installed. The shared editor tools: Scene and orbit cameras, the HUD kit and step tours, Scene-view TextMesh Pro editing, Dock icon, studio layout, package publisher ([glitchr-studio/unity-toolkit](https://github.com/glitchr-studio/unity-toolkit), `#v0.6.0`) |
 | `io.glitchr.store` - Forge Store | Installed. The package store in the editor, connected to Glitch Art's Forge ([glitchr-forge/unity-store](https://github.com/glitchr-forge/unity-store)) |
-| `io.glitchr.mcp` - Forge MCP | Installed. AI assistants (Claude Code, Cursor, VS Code) in the Unity editor through the Model Context Protocol ([glitchr-forge/unity-mcp](https://github.com/glitchr-forge/unity-mcp), `#v10.3.0-glitchr.6`) |
+| `io.glitchr.mcp` - Forge MCP | Installed. the editor's MCP server: MCP clients drive the Unity editor through the Model Context Protocol ([glitchr-forge/unity-mcp](https://github.com/glitchr-forge/unity-mcp), `#v10.3.0-glitchr.6`) |
 | `io.glitchr.licensing` - Forge Seal | Licence checks for a game sold through a Forge: a game adds it itself ([glitchr-forge/unity-licensing](https://github.com/glitchr-forge/unity-licensing)) |
 
 Tile Weaver, Sim Weaver and Flash Weaver are not installed: they are in the catalogue through Glitch Art on GitHub,

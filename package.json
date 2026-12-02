@@ -3,7 +3,7 @@
   "displayName": "Glitch Art Studio",
   "version": "0.5.0",
   "unity": "6000.0",
-  "description": "The base every Glitch Art project starts from: one install brings Forge Toolkit (the shared editor tools), Forge Store (the package store) and Forge MCP (AI assistants in the editor). It depends on Forge Store and is its Glitch Art preset: its \"hub\" section lists those three, Forge Seal (licence checks for games) and the glitchr-forge repositories named unity-* on GitHub, with Glitch Art's look. It holds no code of its own.",
+  "description": "The base every Glitch Art project starts from: one install brings Forge Toolkit (the shared editor tools), Forge Store (the package store) and Forge MCP (the editor's MCP server). It depends on Forge Store and is its Glitch Art preset: its \"hub\" section lists those three, Forge Seal (licence checks for games) and the glitchr-forge repositories named unity-* on GitHub, with Glitch Art's look. It holds no code of its own.",
   "documentationUrl": "https://github.com/glitchr-studio/unity-studio#readme",
   "changelogUrl": "https://github.com/glitchr-studio/unity-studio/blob/main/CHANGELOG.md",
   "licensesUrl": "https://github.com/glitchr-studio/unity-studio/blob/main/LICENSE.md",
