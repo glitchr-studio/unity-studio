@@ -1,0 +1,28 @@
+{
+  "name": "Glitch Art Studio",
+  "fileName": "GlitchArtStudio-{version}",
+  "format": "unitypackage",
+  "packages": [
+    {
+      "name": "io.glitchr.studio",
+      "mode": "raw"
+    }
+  ],
+  "publicPackages": [
+    "io.glitchr.toolkit",
+    "io.glitchr.store",
+    "io.glitchr.mcp"
+  ],
+  "installFrom": [
+    "io.glitchr.store@https://github.com/glitchr-forge/unity-store.git#v1.9.2",
+    "io.glitchr.mcp@https://github.com/glitchr-forge/unity-mcp.git#v10.3.0-glitchr.7"
+  ],
+  "exclude": [
+    "*.psd",
+    "/Branding/",
+    "*.release.json"
+  ],
+  "assetStoreNaming": true,
+  "toolkit": "required",
+  "toolkitUrl": "https://github.com/glitchr-studio/unity-toolkit.git#v0.6.0"
+}

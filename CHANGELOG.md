@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0
+
+Glitch Art Studio on the Asset Store, free: its .unitypackage holds this package alone and, on import, adds Forge
+Toolkit (`glitchr-studio/unity-toolkit#v0.6.0`, now public), Forge Store (`#v1.9.2`) and Forge MCP
+(`#v10.3.0-glitchr.7`) to the project's manifest from their public Git repositories; Unity downloads them. The three
+are this package's dependencies in its `package.json`. The preset asks Forge Store for git's credentials
+(`"gitCredentials": true`): the private `glitchr-forge` repositories are listed with the GitHub login the machine's
+git keeps, no token typed in Unity. Forge MCP `#v10.3.0-glitchr.7` installs from Git complete (`#v10.3.0-glitchr.6`
+lost `Editor/Tools/Build` and did not compile). Built and uploaded by CI (`.github/workflows/asset-store.yml`).
+
 ## 0.5.0
 
 One install brings every plugin a Glitch Art project gets: the sources marked `"install": true` are Forge Toolkit
