@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0
+
+One install brings every plugin a Glitch Art project gets: the sources marked `"install": true` are Forge Toolkit
+0.6.0 (Glitch Art Toolkit under its Forge name, `#v0.6.0`), Forge Store and, new, Forge MCP
+(`glitchr-forge/unity-mcp#v10.3.0-glitchr.6`, which each project's manifest named by hand until now). Forge Seal stays
+in the catalogue, for the games that sell. The package depends on Forge Store 1.9.1.
+
 ## 0.4.1
 
 The preset's catalogue is the GitHub source alone, `glitchr-forge` / `unity-*`: the Forge manifest source is removed

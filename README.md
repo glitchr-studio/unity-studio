@@ -1,6 +1,7 @@
 # Glitch Art Studio (`io.glitchr.studio`)
 
-The package every Glitch Art project starts from. It has no code of its own. It depends on
+The package every Glitch Art project starts from: one install brings the three plugins every project gets, Forge
+Toolkit, Forge Store and Forge MCP. It has no code of its own. It depends on
 [Forge Store](https://github.com/glitchr-forge/unity-store) (`io.glitchr.store`), the open-source package store, and is
 its Glitch Art preset: the `"hub"` section of its `package.json`, which Unity ignores and Forge Store reads from the
 disk as soon as this package is in the project. Forge Store itself stays neutral; everything Glitch Art is here, as
@@ -15,12 +16,13 @@ A user can hide the preset in Forge Store's Sources and add their own sources be
 
 | Package | What it is |
 |---|---|
-| `io.glitchr.toolkit` - Glitch Art Toolkit | The shared editor tools: orbit camera, Scene-view TextMesh Pro editing, Dock icon, studio layout, package publisher, MCP for Unity extensions ([glitchr-studio/unity-toolkit](https://github.com/glitchr-studio/unity-toolkit)) |
-| `io.glitchr.store` - Forge Store | The package store in the editor, connected to Glitch Art's Forge ([glitchr-forge/unity-store](https://github.com/glitchr-forge/unity-store)) |
+| `io.glitchr.toolkit` - Forge Toolkit | Installed. The shared editor tools: Scene and orbit cameras, the HUD kit and step tours, Scene-view TextMesh Pro editing, Dock icon, studio layout, package publisher ([glitchr-studio/unity-toolkit](https://github.com/glitchr-studio/unity-toolkit), `#v0.6.0`) |
+| `io.glitchr.store` - Forge Store | Installed. The package store in the editor, connected to Glitch Art's Forge ([glitchr-forge/unity-store](https://github.com/glitchr-forge/unity-store)) |
+| `io.glitchr.mcp` - Forge MCP | Installed. AI assistants (Claude Code, Cursor, VS Code) in the Unity editor through the Model Context Protocol ([glitchr-forge/unity-mcp](https://github.com/glitchr-forge/unity-mcp), `#v10.3.0-glitchr.6`) |
 | `io.glitchr.licensing` - Forge Seal | Licence checks for a game sold through a Forge: a game adds it itself ([glitchr-forge/unity-licensing](https://github.com/glitchr-forge/unity-licensing)) |
 
-Not listed: Tile Weaver (`io.glitchr.tileweaver`), only in the projects that use it, and MCP for Unity, installed from
-Marco's fork by each project's `manifest.json`.
+Tile Weaver, Sim Weaver and Flash Weaver are not installed: they are in the catalogue through Glitch Art on GitHub,
+for the projects that use them.
 
 ## Install
 
@@ -31,7 +33,7 @@ Or by hand, in `Packages/manifest.json` - Forge Store first, then this package:
 
 ```json
 "io.glitchr.store": "https://github.com/glitchr-forge/unity-store.git",
-"io.glitchr.studio": "https://github.com/glitchr-studio/unity-studio.git#v0.4.1"
+"io.glitchr.studio": "https://github.com/glitchr-studio/unity-studio.git#v0.5.0"
 ```
 
 Window > Forge Store then shows Glitch Art's sources; install the packages the project needs.
@@ -39,7 +41,7 @@ Window > Forge Store then shows Glitch Art's sources; install the packages the p
 The dependency on `io.glitchr.store` is declared, but Unity resolves a package's dependencies from a registry only,
 never from Git. Checked with Unity 6000.3.28f1: when the project lists `io.glitchr.store` itself (from Git or a
 folder), that entry wins whatever version this package asks for; without it, the project's packages fail to resolve
-("Package [io.glitchr.store@1.2.0] cannot be found"). So list both, as above, until Glitch Art's Forge serves the
+("Package [io.glitchr.store@1.9.1] cannot be found"). So list both, as above, until Glitch Art's Forge serves the
 `io.glitchr.*` packages as a scoped registry: then this package alone brings the store.
 
 ## The `"hub"` section
@@ -54,8 +56,10 @@ every project gets:
   "version": 1,
   "name": "Glitch Art",
   "sources": [
-    {"name": "Glitch Art Toolkit", "type": "git", "url": "https://github.com/glitchr-studio/unity-toolkit.git#v0.4.0",
-     "package": "io.glitchr.toolkit", "install": true}
+    {"name": "Forge Toolkit", "type": "git", "url": "https://github.com/glitchr-studio/unity-toolkit.git#v0.6.0",
+     "package": "io.glitchr.toolkit", "install": true},
+    {"name": "Forge MCP", "type": "git", "url": "https://github.com/glitchr-forge/unity-mcp.git#v10.3.0-glitchr.6",
+     "package": "io.glitchr.mcp", "install": true}
   ]
 }
 ```
